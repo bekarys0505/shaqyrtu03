@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Күмісай Әжеміздің 75 Жас Мерейтойы</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Playfair+Display:wght@400;600;700;800&family=Great+Vibes&family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg:#07150f;
+      --bg2:#0d2418;
+      --gold:#d4af37;
+      --gold2:#ffefad;
+      --gold3:#8c6b1b;
+      --paper:#fdfbf5;
+      --text:#102116;
+    }
+    *{scroll-behavior:smooth}
+    body{
+      font-family:'Montserrat',sans-serif;
+      background:
+        radial-gradient(circle at 20% 10%, rgba(212,175,55,.08), transparent 20%),
+        radial-gradient(circle at 80% 20%, rgba(212,175,55,.06), transparent 22%),
+        radial-gradient(circle at 50% 50%, rgba(16,54,32,.45), rgba(3,15,8,.98)),
+        var(--bg);
+      color:var(--text);
+      overflow-x:hidden;
+    }
+    .font-ornate{font-family:'Cinzel Decorative',serif}
+    .font-serif-title{font-family:'Playfair Display',serif}
+    .font-script{font-family:'Great Vibes',cursive}
+    .gold-gradient-text{
+      background:linear-gradient(135deg,#fff3b7 0%,#d4af37 45%,#8c6b1b 100%);
+      -webkit-background-clip:text;background-clip:text;
+      -webkit-text-fill-color:transparent;
+      text-shadow:0 1px 1px rgba(255,255,255,.08);
+    }
+    .gold-bg{background:linear-gradient(135deg,#ffefad 0%,#d4af37 50%,#aa7c11 100%)}
+    .damask-card{
+      background:
+        linear-gradient(rgba(255,255,255,.7),rgba(255,255,255,.7)),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='90' viewBox='0 0 80 80'%3E%3Cg fill='%23e7d08d' fill-opacity='0.14'%3E%3Cpath fill-rule='evenodd' d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm1-61c3.134 0 5.657-2.523 5.657-5.657 0-3.134-2.523-5.657-5.657-5.657-3.134 0-5.657 2.523-5.657 5.657 0 3.134 2.523 5.657 5.657 5.657zm0 52c3.134 0 5.657-2.523 5.657-5.657 0-3.134-2.523-5.657-5.657-5.657-3.134 0-5.657 2.523-5.657 5.657 0 3.134 2.523 5.657 5.657 5.657z'/%3E%3C/g%3E%3C/svg%3E");
+      border:2px solid rgba(212,175,55,.55);
+      box-shadow:0 25px 60px rgba(0,0,0,.18), inset 0 0 0 1px rgba(255,255,255,.45);
+      backdrop-filter: blur(3px);
+    }
+    .section-title-line{width:72px;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:10px auto 0}
+    @keyframes rotate-border{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+    @keyframes pulse-gold{
+      0%,100%{transform:scale(1);box-shadow:0 0 0 0 rgba(212,175,55,.75)}
+      50%{transform:scale(1.06);box-shadow:0 0 0 16px rgba(212,175,55,0)}
+    }
+    @keyframes fadeUp{
+      from{opacity:0;transform:translateY(24px)}
+      to{opacity:1;transform:translateY(0)}
+    }
+    .rotating-ring{animation:rotate-border 16s linear infinite}
+    .pulse-btn{animation:pulse-gold 2.6s infinite}
+    .reveal{opacity:0;transform:translateY(22px);transition:.8s cubic-bezier(.2,.8,.2,1)}
+    .reveal.show{opacity:1;transform:none}
+    .cinematic-line{opacity:0;transform:translateY(20px);transition:all 1s cubic-bezier(.16,1,.3,1)}
+    .cinematic-line.active{opacity:1;transform:translateY(0)}
+    .glass{
+      background:rgba(255,255,255,.1);
+      backdrop-filter: blur(10px);
+      border:1px solid rgba(255,255,255,.12);
+    }
+    ::-webkit-scrollbar{width:8px}
+    ::-webkit-scrollbar-thumb{background:#c9a538;border-radius:999px}
+    .hero-photo{aspect-ratio:1/1}
+    .countdownBox{
+      background:linear-gradient(180deg,#fff4c7 0%, #d4af37 45%, #b48317 55%, #fff0b8 100%);
+      border:1px solid rgba(140,107,27,.7);
+      box-shadow:0 10px 24px rgba(0,0,0,.12), inset 0 1px 0 rgba(255,255,255,.4);
+    }
+  </style>
+</head>
+<body class="min-h-screen">
+  <canvas id="goldCanvas" class="fixed inset-0 pointer-events-none z-30"></canvas>
+
+  <audio id="bgMusic" loop preload="auto">
+    <source src="Bauyrzan_Tanirbergen_Qazagymai.mp3" type="audio/mpeg" id="primaryAudio">
+    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-8.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Splash -->
+  <div id="splashScreen" class="fixed inset-0 z-50 flex items-center justify-center bg-black/95 px-6 text-center transition-all duration-1000">
+    <video class="absolute inset-0 w-full h-full object-cover opacity-25" autoplay muted loop playsinline>
+      <source src="https://assets.mixkit.co/videos/preview/mixkit-gold-dust-particles-moving-background-42171-large.mp4" type="video/mp4">
+    </video>
+    <div class="absolute inset-0 opacity-15 bg-repeat bg-center" style="background-image:url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2240%22 height=%2240%22 viewBox=%220 0 40 40%22%3E%3Cpath fill=%22%23d4af37%22 d=%22M20 0c11 0 20 9 20 20s-9 20-20 20S0 31 0 20 9 0 20 0zm0 4C11.2 4 4 11.2 4 20s7.2 16 16 16 16-7.2 16-16S28.8 4 20 4z%22/%3E%3C/svg%3E');"></div>
+    <div class="relative z-10 max-w-2xl space-y-5">
+      <div class="text-5xl text-yellow-500 animate-pulse">⚜️</div>
+      <div class="space-y-4 font-serif-title font-bold text-white tracking-wide">
+        <p class="cinematic-line text-lg sm:text-xl text-yellow-300 font-ornate" id="line1">Құрметті қонақ!</p>
+        <p class="cinematic-line text-xl text-gray-300 font-ornate" id="line2">Сізді</p>
+        <p class="cinematic-line text-3xl sm:text-5xl gold-gradient-text tracking-widest uppercase font-ornate" id="line3">Күмісай әжеміздің</p>
+        <p class="cinematic-line text-xl sm:text-3xl text-yellow-100 font-semibold" id="line4">75 жас мерейтойына</p>
+        <p class="cinematic-line text-lg sm:text-2xl text-gray-300" id="line5">арналған салтанатты кешке</p>
+        <p class="cinematic-line text-2xl sm:text-4xl text-yellow-400 tracking-wider" id="line6">шақырамыз</p>
+      </div>
+      <div class="w-20 h-[2px] bg-yellow-500 mx-auto opacity-0 transition-opacity duration-1000" id="lineSeparator"></div>
+      <p class="cinematic-line text-xs sm:text-sm text-yellow-100/80 tracking-[0.25em] uppercase" id="introSubtext">75 жылдық ғұмыр — бір әулеттің тарихы</p>
+      <div class="pt-3 opacity-0 transition-all duration-1000 translate-y-4" id="introBtnContainer">
+        <button onclick="revealInvitation()" class="pulse-btn gold-bg text-emerald-950 font-bold px-10 py-4 rounded-full text-sm sm:text-base tracking-widest shadow-2xl active:scale-95 uppercase">
+          Шақыруды ашу ✨
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating buttons -->
+  <div id="audioToggleContainer" class="fixed bottom-6 right-6 z-40 hidden">
+    <button id="musicToggleBtn" onclick="toggleMusic()" class="bg-yellow-500 hover:bg-yellow-600 text-white w-14 h-14 rounded-full flex flex-col items-center justify-center shadow-2xl border-2 border-white">
+      <span id="musicIcon" class="text-xl">🔊</span>
+      <span class="text-[8px] font-bold">ӘУЕН</span>
+    </button>
+  </div>
+  <a href="#rsvp" class="fixed bottom-6 left-6 z-40 gold-bg text-emerald-950 hidden md:flex items-center gap-2 px-4 py-3 rounded-full shadow-2xl font-bold text-xs tracking-widest uppercase" id="rsvpFab">RSVP ✍️</a>
+
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10 relative z-10">
+    <!-- HERO -->
+    <section class="damask-card rounded-[32px] p-6 sm:p-10 lg:p-12 overflow-hidden reveal">
+      <div class="grid lg:grid-cols-2 gap-10 items-center">
+        <div class="text-center lg:text-left order-2 lg:order-1">
+          <p class="text-xs sm:text-sm uppercase tracking-[0.3em] text-yellow-700 font-bold">Аяулы анамыздың мерейтойы</p>
+          <h1 class="mt-3 text-4xl sm:text-5xl lg:text-6xl leading-tight font-ornate gold-gradient-text uppercase">Күмісай Әже</h1>
+          <p class="mt-3 text-xl sm:text-2xl lg:text-3xl font-serif-title font-bold text-emerald-950 tracking-[0.22em] uppercase">75 жас мерейтойы</p>
+
+          <div class="mt-6 max-w-xl mx-auto lg:mx-0">
+            <p class="font-serif-title text-lg sm:text-xl italic text-emerald-950 font-semibold leading-relaxed">
+              «Бір әулеттің алтын қазығы, ұрпағының асыл анасы»
+            </p>
+          </div>
+
+          <div class="mt-8 grid sm:grid-cols-3 gap-3 text-left">
+            <div class="glass rounded-2xl p-4 text-white bg-emerald-950/85">
+              <div class="text-yellow-300 text-xs uppercase tracking-widest">Күні</div>
+              <div class="font-bold mt-1">9 тамыз 2026</div>
+            </div>
+            <div class="glass rounded-2xl p-4 text-white bg-emerald-950/85">
+              <div class="text-yellow-300 text-xs uppercase tracking-widest">Уақыты</div>
+              <div class="font-bold mt-1">18:00</div>
+            </div>
+            <div class="glass rounded-2xl p-4 text-white bg-emerald-950/85">
+              <div class="text-yellow-300 text-xs uppercase tracking-widest">Өтетін жер</div>
+              <div class="font-bold mt-1">“Бақыт” мейрамханасы</div>
+            </div>
+          </div>
+
+          <div class="mt-8 flex flex-col sm:flex-row gap-3 justify-center lg:justify-start">
+            <a href="#location" class="gold-bg text-emerald-950 font-bold px-6 py-3 rounded-full shadow-xl uppercase tracking-widest text-xs sm:text-sm">Мекенжай</a>
+            <a href="#rsvp" class="bg-emerald-950 text-white font-bold px-6 py-3 rounded-full shadow-xl uppercase tracking-widest text-xs sm:text-sm border border-yellow-500/60">Жауап жіберу</a>
+          </div>
+        </div>
+
+        <div class="relative w-[340px] h-[340px] md:w-[420px] md:h-[420px] mx-auto my-6 flex items-center justify-center">
+
+    <!-- Outer glowing spinning gold ring -->
+    <div class="absolute inset-0 rounded-full border-[5px] border-dashed border-yellow-400 opacity-90 rotating-ring shadow-[0_0_35px_rgba(255,215,0,0.45)]"></div>
+
+    <!-- Soft golden glow -->
+    <div class="absolute inset-4 rounded-full bg-yellow-400/20 blur-2xl"></div>
+
+    <!-- Inner solid gold border ring -->
+    <div class="absolute inset-3 rounded-full border-[6px] border-yellow-300 shadow-[0_0_30px_rgba(255,215,0,0.35)]"></div>
+    
+    <!-- Circular Profile image wrapper -->
+    <div class="w-[280px] h-[280px] md:w-[340px] md:h-[340px] rounded-full overflow-hidden relative z-10 bg-emerald-950 flex items-center justify-center p-1 shadow-2xl border-[4px] border-yellow-400">
+        <img id="grandmaPhoto" src="kumisai.jpg" onerror="showPlaceholderSilhouette(this)" class="w-full h-full object-cover rounded-full" alt="Күмісай Әже">
+        
+        <!-- Dynamic Silhouette placeholder if image not found -->
+        <div id="grandmaPlaceholder" class="hidden flex flex-col items-center justify-center text-center p-4">
+            <svg class="w-20 h-20 text-yellow-400 opacity-50 mb-2" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm0 14.2c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08-1.29 1.94-3.5 3.22-6 3.22z"/>
+            </svg>
+            <p class="text-xs font-serif-title gold-gradient-text uppercase tracking-widest font-bold">Күмісай әжеміз</p>
+            <p class="text-[10px] text-yellow-100 opacity-70 mt-1 italic">(kumisai.jpg суреті салынады)</p>
+        </div>
+    </div>
+</div>
+      </div>
+    </section>
+
+    <!-- INVITE -->
+    <section class="damask-card rounded-[32px] p-6 sm:p-10 mt-8 reveal text-center">
+      <div class="text-4xl text-yellow-600">⚜️</div>
+      <p class="mt-4 text-xs uppercase tracking-[0.35em] text-yellow-700 font-bold">Құрметті қонақтар</p>
+      <h2 class="mt-2 text-2xl sm:text-3xl font-serif-title font-bold text-emerald-950">Ақ тілекке толы кешке шақырамыз</h2>
+      <div class="section-title-line"></div>
+      <div class="max-w-3xl mx-auto mt-6 text-sm sm:text-base leading-8 text-emerald-950">
+        <p class="font-semibold italic text-gray-700">Құрметті ағайын-туыс, бауырлар, құда-жекжат, дос-жарандар, нағашы-жиен, бөлелер, құрбы-құрдас, көршілер!</p>
+        <p class="mt-4">
+          Сіздерді аяулы анамыз, ардақты әжеміз <span class="font-bold text-yellow-700">КҮМІСАЙДЫҢ</span> 75 жас мерейтойына арналған
+          салтанатты кештің қадірлі қонағы болуға шын жүректен шақырамыз.
+        </p>
+        <p class="mt-4">
+          Біздің қуанышымызды бөлісіп, ақ тілегіңіз бен ақ батаңызды арнап, мерейлі сәттің сәнін келтірсеңіздер — біз үшін үлкен құрмет.
+        </p>
+      </div>
+    </section>
+
+    <!-- TIMELINE -->
+    <section class="damask-card rounded-[32px] p-6 sm:p-10 mt-8 reveal">
+      <div class="text-center">
+        <p class="text-xs uppercase tracking-[0.35em] text-yellow-700 font-bold">Ғұмыр белестері</p>
+        <h2 class="mt-2 text-2xl sm:text-3xl font-serif-title font-bold text-emerald-950">Өмір жолы</h2>
+        <div class="section-title-line"></div>
+      </div>
+
+      <div class="relative mt-8 pl-4 sm:pl-8 before:absolute before:left-2 sm:before:left-4 before:top-2 before:bottom-2 before:w-px before:bg-yellow-500/40">
+        <div class="space-y-8">
+          <div class="relative pl-8 sm:pl-10">
+            <div class="absolute left-[-2px] sm:left-0 top-1 w-8 h-8 rounded-full gold-bg flex items-center justify-center shadow-lg">👶</div>
+            <h3 class="font-bold text-yellow-700">Балалық шағы</h3>
+            <p class="text-sm text-gray-700 mt-2 leading-7">Мейірім мен ізгілікке толы шаңырақта өсіп, үлкенге құрмет, кішіге ізет көрсетуді бойына сіңірген бал дәурені.</p>
+          </div>
+          <div class="relative pl-8 sm:pl-10">
+            <div class="absolute left-[-2px] sm:left-0 top-1 w-8 h-8 rounded-full gold-bg flex items-center justify-center shadow-lg">💍</div>
+            <h3 class="font-bold text-yellow-700">Отбасы құрған жылдары</h3>
+            <p class="text-sm text-gray-700 mt-2 leading-7">Өмірлік жарымен шаңырақ көтеріп, берекелі отбасының іргетасын қалаған, өнегесімен ұрпаққа жол көрсеткен кезең.</p>
+          </div>
+          <div class="relative pl-8 sm:pl-10">
+            <div class="absolute left-[-2px] sm:left-0 top-1 w-8 h-8 rounded-full gold-bg flex items-center justify-center shadow-lg">👨‍👩‍👧‍👦</div>
+            <h3 class="font-bold text-yellow-700">Балалары мен немерелері</h3>
+            <p class="text-sm text-gray-700 mt-2 leading-7">Ұл-қыздарын өсіріп, немере-шөбересінің сүйікті әжесіне айналған, ақ батасы мен мейірімі төгілген бақытты шақ.</p>
+          </div>
+          <div class="relative pl-8 sm:pl-10">
+            <div class="absolute left-[-2px] sm:left-0 top-1 w-8 h-8 rounded-full gold-bg flex items-center justify-center shadow-lg">🌹</div>
+            <h3 class="font-bold text-yellow-700">75 жас мерейтойы</h3>
+            <p class="text-sm text-gray-700 mt-2 leading-7">Әулеттің алтын діңгегі болып отырған аяулы анамыздың мерейлі белесі — бәріміз үшін қуанышты күн.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOCATION -->
+    <section id="location" class="damask-card rounded-[32px] p-6 sm:p-10 mt-8 reveal">
+      <div class="text-center">
+        <p class="text-xs uppercase tracking-[0.35em] text-yellow-700 font-bold">Өтетін мекеніміз</p>
+        <h2 class="mt-2 text-2xl sm:text-3xl font-serif-title font-bold text-emerald-950">Мекенжай</h2>
+        <div class="section-title-line"></div>
+      </div>
+
+      <div class="grid lg:grid-cols-2 gap-8 mt-8 items-start">
+        <div class="space-y-5">
+          <div class="bg-yellow-50/90 border border-yellow-200 rounded-3xl p-6 shadow-inner">
+            <p class="text-xs uppercase tracking-[0.3em] text-yellow-700 font-bold">Мерейтой өтетін орын</p>
+            <h3 class="mt-2 text-3xl font-serif-title font-bold text-emerald-950">“Бақыт”</h3>
+            <p class="text-yellow-800 font-bold uppercase tracking-wider text-sm">мейрамханасы</p>
+
+            <div class="mt-5 space-y-3 text-sm text-emerald-950">
+              <div>📍 <strong>Жамбыл облысы</strong></div>
+              <div>🌾 <strong>Меркі ауданы</strong></div>
+              <div>🕕 <strong>9 тамыз 2026, 18:00</strong></div>
+            </div>
+
+            <div class="mt-6 flex flex-col sm:flex-row gap-3">
+              <a href="https://maps.app.goo.gl/bxtuu493WwGAhE8x8" target="_blank" class="flex-1 gold-bg text-emerald-950 text-center font-bold px-5 py-3 rounded-2xl uppercase tracking-wider text-xs">Google Карта</a>
+              <a href="https://2gis.kz/route" target="_blank" class="flex-1 bg-emerald-950 text-white text-center font-bold px-5 py-3 rounded-2xl uppercase tracking-wider text-xs border border-yellow-500/50">2GIS маршрут</a>
+            </div>
+          </div>
+
+          <div class="bg-emerald-950 text-white rounded-3xl p-5 border border-yellow-500/40">
+            <p class="text-yellow-300 text-xs uppercase tracking-[0.3em]">Той иелері</p>
+            <p class="font-script text-3xl mt-2">Ұл-қыздары мен немерелері</p>
+          </div>
+        </div>
+
+        <div class="bg-emerald-50/80 rounded-3xl p-5 border border-yellow-200 shadow-inner">
+          <div class="text-center text-sm font-bold text-emerald-900 uppercase tracking-[0.25em] mb-4">Тамыз 2026</div>
+          <div class="grid grid-cols-7 text-center text-[10px] font-bold text-emerald-800 mb-3 border-b border-yellow-100 pb-2">
+            <span>ДС</span><span>СС</span><span>СР</span><span>БС</span><span>ЖМ</span><span>СН</span><span>ЖК</span>
+          </div>
+          <div class="grid grid-cols-7 text-center text-sm gap-y-3 font-semibold">
+            <span></span><span></span><span></span><span></span><span></span>
+            <span>1</span><span>2</span>
+            <span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span>
+            <span class="relative flex items-center justify-center font-bold text-emerald-950">
+              <span class="absolute w-9 h-9 rounded-full gold-bg animate-ping opacity-60"></span>
+              <span class="absolute w-9 h-9 rounded-full gold-bg shadow"></span>
+              <span class="relative z-10 text-white">9</span>
+            </span>
+            <span>10</span><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span>16</span>
+            <span>17</span><span>18</span><span>19</span><span>20</span><span>21</span><span>22</span><span>23</span>
+            <span>24</span><span>25</span><span>26</span><span>27</span><span>28</span><span>29</span><span>30</span>
+            <span>31</span>
+          </div>
+          <div class="text-center mt-5 pt-4 border-t border-yellow-100 text-sm text-emerald-900">
+            Басталу уақыты: <span class="font-bold text-yellow-700">18:00</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COUNTDOWN -->
+    <section class="damask-card rounded-[32px] p-6 sm:p-10 mt-8 reveal text-center">
+      <p class="text-xs uppercase tracking-[0.35em] text-yellow-700 font-bold">Мерейтой басталғанға дейін</p>
+      <h2 class="mt-2 text-2xl sm:text-3xl font-serif-title font-bold text-emerald-950">Кері санақ</h2>
+      <div class="section-title-line"></div>
+
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-3xl mx-auto mt-8">
+        <div class="countdownBox rounded-3xl p-5"><div id="timer_days" class="text-4xl font-bold text-gray-950">00</div><div class="text-xs font-bold uppercase mt-2 text-emerald-950">Күн</div></div>
+        <div class="countdownBox rounded-3xl p-5"><div id="timer_hours" class="text-4xl font-bold text-gray-950">00</div><div class="text-xs font-bold uppercase mt-2 text-emerald-950">Сағат</div></div>
+        <div class="countdownBox rounded-3xl p-5"><div id="timer_minutes" class="text-4xl font-bold text-gray-950">00</div><div class="text-xs font-bold uppercase mt-2 text-emerald-950">Минут</div></div>
+        <div class="countdownBox rounded-3xl p-5"><div id="timer_seconds" class="text-4xl font-bold text-gray-950 animate-pulse">00</div><div class="text-xs font-bold uppercase mt-2 text-emerald-950">Секунд</div></div>
+      </div>
+    </section>
+
+    <!-- RSVP -->
+    <section id="rsvp" class="bg-emerald-950 text-white p-6 sm:p-8 rounded-[32px] shadow-2xl border-2 border-yellow-400 mt-8 reveal max-w-3xl mx-auto">
+      <h2 class="text-center text-2xl font-serif-title gold-gradient-text font-bold uppercase tracking-wider">RSVP / Сауалнама</h2>
+      <p class="text-center text-xs sm:text-sm text-gray-300 mt-3 max-w-2xl mx-auto">Мерейтойға келетіндігіңізді төмендегі форма арқылы растауыңызды сұраймыз. Жауаптар қонақтар тізіміне сақталады.</p>
+
+      <form id="rsvpForm" onsubmit="submitRSVP(event)" class="space-y-5 mt-8">
+        <div>
+          <label for="guestName" class="block text-xs font-bold text-yellow-400 mb-2 uppercase tracking-widest">Аты-жөніңіз</label>
+          <input id="guestName" required class="w-full px-4 py-3 rounded-2xl bg-white text-emerald-950 focus:outline-none focus:ring-2 focus:ring-yellow-500 font-semibold" type="text" placeholder="Мысалы: Асан Саматұлы">
+        </div>
+
+        <div>
+          <span class="block text-xs font-bold text-yellow-400 mb-2 uppercase tracking-widest">Тойға келесіз бе?</span>
+          <div class="grid sm:grid-cols-2 gap-3">
+            <label class="rounded-2xl border border-emerald-700 p-4 bg-emerald-900/60 flex items-center gap-3 cursor-pointer">
+              <input type="radio" name="attendance" value="Иә, әрине келемін" checked class="accent-yellow-500">
+              <span class="font-semibold">🙋‍♂️ Иә, әрине келемін</span>
+            </label>
+            <label class="rounded-2xl border border-emerald-700 p-4 bg-emerald-900/60 flex items-center gap-3 cursor-pointer">
+              <input type="radio" name="attendance" value="Өкінішке орай, келе алмаймын" class="accent-yellow-500">
+              <span class="font-semibold">😔 Өкінішке орай, келе алмаймын</span>
+            </label>
+          </div>
+        </div>
+
+        <button type="submit" class="w-full gold-bg text-emerald-950 font-bold text-sm py-3.5 rounded-2xl shadow-lg uppercase tracking-widest">Жіберу</button>
+      </form>
+    </section>
+
+    <!-- ADMIN -->
+    <div class="flex justify-center my-6 reveal">
+      <button onclick="toggleAdminPanel()" class="opacity-60 hover:opacity-100 transition text-yellow-500 text-xs flex items-center gap-2 uppercase tracking-widest font-bold">
+        ⚜️ Басқару тақтасы ⚜️
+      </button>
+    </div>
+
+    <section id="guestAdminBoard" class="hidden bg-white rounded-[28px] shadow-2xl p-5 sm:p-6 border-4 border-yellow-500 text-left max-w-4xl mx-auto reveal">
+      <div class="flex justify-between items-center border-b border-yellow-200 pb-3 mb-4">
+        <h3 class="text-base sm:text-lg font-bold text-emerald-950 flex items-center gap-2">
+          📊 Қонақтарды есептеу панелі
+          <span id="totalGuestsBadge" class="bg-yellow-500 text-emerald-950 text-xs px-2 py-0.5 rounded-full font-bold">0</span>
+        </h3>
+        <button onclick="toggleAdminPanel()" class="text-gray-400 hover:text-gray-600 text-sm">❌</button>
+      </div>
+
+      <div class="grid sm:grid-cols-2 gap-3 mb-4 text-center">
+        <div class="bg-emerald-50 border border-emerald-100 p-3 rounded-2xl">
+          <p class="text-[10px] text-gray-500 uppercase font-bold">🙋‍♂️ Келетіндер</p>
+          <p id="statsAttending" class="text-2xl font-bold text-emerald-800">0</p>
+        </div>
+        <div class="bg-red-50 border border-red-100 p-3 rounded-2xl">
+          <p class="text-[10px] text-gray-500 uppercase font-bold">😔 Келмейтіндер</p>
+          <p id="statsAbsent" class="text-2xl font-bold text-red-800">0</p>
+        </div>
+      </div>
+
+      <div class="overflow-x-auto max-h-80 border border-gray-100 rounded-2xl">
+        <table class="min-w-full text-sm text-left text-gray-700">
+          <thead class="bg-gray-50 text-emerald-950 uppercase font-bold border-b border-gray-100">
+            <tr>
+              <th class="px-3 py-3">№</th>
+              <th class="px-3 py-3">Аты-жөні</th>
+              <th class="px-3 py-3">Статус</th>
+              <th class="px-3 py-3">Уақыты</th>
+            </tr>
+          </thead>
+          <tbody id="guestTableBody" class="divide-y divide-gray-100 font-medium"></tbody>
+        </table>
+      </div>
+
+      <div class="flex flex-col sm:flex-row gap-3 mt-4">
+        <button onclick="exportToExcel()" class="flex-1 bg-yellow-500 hover:bg-yellow-600 text-emerald-950 font-bold text-xs py-3 px-3 rounded-2xl shadow uppercase">📥 Excel-ге жүктеу (CSV)</button>
+        <button onclick="clearGuestList()" class="bg-red-600 hover:bg-red-700 text-white font-bold text-xs py-3 px-4 rounded-2xl uppercase">🗑️ Тазалау</button>
+      </div>
+    </section>
+
+    <footer class="mt-10 mb-6 text-center text-xs text-yellow-500/80 tracking-wider">
+      © 2026 Салтанатты шақыру | Күмісай Әже 75 жас мерейтойы
+    </footer>
+  </main>
+
+  <div id="toast" class="fixed top-5 left-1/2 -translate-x-1/2 bg-yellow-500 text-emerald-950 px-6 py-3 rounded-full shadow-2xl border-2 border-white z-50 font-bold text-xs sm:text-sm hidden"></div>
+
+  <script>
+        const countdownTarget = new Date("2026-08-10T18:00:00").getTime();
+
+    // Google Sheets Web App URL осында қойылады
+    const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxYmC03H7Wd3Wd7PI1_PWlKPzOBE5znLM7to0M7ZA1wY6fszS_Y-12TJ-fpzq512D4uwg/exec";
+
+    async function sendToGoogleSheets(payload) {
+      if (!GOOGLE_SCRIPT_URL || GOOGLE_SCRIPT_URL.includes("PASTE_YOUR_GOOGLE_APPS_SCRIPT_WEBAPP_URL_HERE")) {
+        return { ok: false, reason: "missing_url" };
+      }
+      try {
+        const formData = new FormData();
+        formData.append("name", payload.name || "");
+        formData.append("attendance", payload.attendance || "");
+        formData.append("timestamp", payload.timestamp || "");
+
+        const res = await fetch(GOOGLE_SCRIPT_URL, {
+          method: 'POST',
+          body: formData
+        });
+
+        const text = await res.text().catch(() => '');
+        let data = {};
+        try { data = JSON.parse(text || '{}'); } catch(e) {}
+        return { ok: res.ok || text.includes('success') || text.includes('Saved'), data, raw: text };
+      } catch (err) {
+        return { ok: false, reason: "network_error", error: String(err) };
+      }
+    }
+
+    const audioElem = document.getElementById('bgMusic');
+
+    audioElem.addEventListener('error', function() {
+      const primarySource = document.getElementById('primaryAudio');
+      if (primarySource) {
+        primarySource.remove();
+        audioElem.load();
+      }
+    }, true);
+
+    window.addEventListener('DOMContentLoaded', () => {
+      const delays = [500, 1200, 1900, 2600, 3300, 4000];
+      ['line1','line2','line3','line4','line5','line6'].forEach((id, i) => {
+        setTimeout(() => document.getElementById(id)?.classList.add('active'), delays[i]);
+      });
+      setTimeout(() => document.getElementById('lineSeparator')?.classList.remove('opacity-0'), 4700);
+      setTimeout(() => document.getElementById('introSubtext')?.classList.add('active'), 5100);
+      setTimeout(() => document.getElementById('introBtnContainer')?.classList.remove('opacity-0','translate-y-4'), 5800);
+
+      renderGuests();
+      initReveal();
+      updateTimer();
+    });
+
+    function revealInvitation() {
+      document.getElementById('splashScreen').classList.add('opacity-0', 'pointer-events-none');
+      document.getElementById('audioToggleContainer').classList.remove('hidden');
+      document.getElementById('rsvpFab').classList.remove('hidden');
+      audioElem.play().catch(() => {});
+      initParticles();
+      triggerFireworkBurst();
+    }
+
+    function toggleMusic() {
+      const icon = document.getElementById('musicIcon');
+      if (audioElem.paused) {
+        audioElem.play().then(() => {
+          icon.textContent = "🔊";
+          showToast("Әуен қосылды 🎶");
+        }).catch(() => showToast("Әуен қосылмады"));
+      } else {
+        audioElem.pause();
+        icon.textContent = "🔇";
+        showToast("Әуен өшірілді");
+      }
+    }
+
+    function updateTimer() {
+      const now = Date.now();
+      const distance = countdownTarget - now;
+      const d = Math.max(0, distance);
+      const days = Math.floor(d / (1000*60*60*24));
+      const hours = Math.floor((d % (1000*60*60*24)) / (1000*60*60));
+      const minutes = Math.floor((d % (1000*60*60)) / (1000*60));
+      const seconds = Math.floor((d % (1000*60)) / 1000);
+
+      document.getElementById('timer_days').textContent = String(days).padStart(2,'0');
+      document.getElementById('timer_hours').textContent = String(hours).padStart(2,'0');
+      document.getElementById('timer_minutes').textContent = String(minutes).padStart(2,'0');
+      document.getElementById('timer_seconds').textContent = String(seconds).padStart(2,'0');
+    }
+    setInterval(updateTimer, 1000);
+
+    function getGuestList() {
+      try {
+        return JSON.parse(localStorage.getItem('kumisai_rsvp_list') || '[]');
+      } catch {
+        return [];
+      }
+    }
+    function saveGuestList(list) {
+      localStorage.setItem('kumisai_rsvp_list', JSON.stringify(list));
+    }
+
+    function renderGuests() {
+      const guests = getGuestList();
+      const tbody = document.getElementById('guestTableBody');
+      let attending = 0, absent = 0;
+      tbody.innerHTML = '';
+
+      if (!guests.length) {
+        tbody.innerHTML = `<tr><td colspan="4" class="px-3 py-5 text-center text-gray-400 italic">Қазірше жауаптар жоқ…</td></tr>`;
+      } else {
+        guests.forEach((g, idx) => {
+          const isAttending = g.attendance.includes('Иә');
+          if (isAttending) attending++; else absent++;
+          const badgeClass = isAttending ? 'bg-emerald-100 text-emerald-800' : 'bg-red-100 text-red-800';
+          tbody.innerHTML += `
+            <tr class="hover:bg-gray-50 transition">
+              <td class="px-3 py-3">${idx + 1}</td>
+              <td class="px-3 py-3 text-emerald-950">${escapeHTML(g.name)}</td>
+              <td class="px-3 py-3"><span class="px-2 py-1 rounded-full text-[11px] font-bold ${badgeClass}">${isAttending ? '🙋‍♂️ Келеді' : '😔 Келмейді'}</span></td>
+              <td class="px-3 py-3 text-gray-500">${escapeHTML(g.timestamp || '')}</td>
+            </tr>`;
+        });
+      }
+      document.getElementById('totalGuestsBadge').textContent = guests.length;
+      document.getElementById('statsAttending').textContent = attending;
+      document.getElementById('statsAbsent').textContent = absent;
+    }
+
+    async function submitRSVP(e) {
+      e.preventDefault();
+      const guestName = document.getElementById('guestName').value.trim();
+      const attendance = document.querySelector('input[name="attendance"]:checked')?.value || '';
+      if (!guestName) return showToast("Аты-жөніңізді енгізіңіз");
+
+      const payload = {
+        name: guestName,
+        attendance,
+        timestamp: new Date().toLocaleString('kk-KZ')
+      };
+
+      const guests = getGuestList();
+      guests.push(payload);
+      saveGuestList(guests);
+      renderGuests();
+      triggerFireworkBurst();
+
+      const result = await sendToGoogleSheets(payload);
+
+      if (result.ok) {
+        showToast("Жауап жіберілді ✓");
+      } else if (result.reason === "missing_url") {
+        showToast("Жауап сақталды. Google Sheets URL әлі қосылмаған");
+      } else {
+        showToast("Жауап сақталды, бірақ кестеге жіберілмеді");
+      }
+
+      document.getElementById('rsvpForm').reset();
+      document.querySelector('input[name="attendance"][value="Иә, әрине келемін"]').checked = true;
+    }
+
+    function exportToExcel() {
+      const guests = getGuestList();
+      if (!guests.length) return showToast("Тізім бос");
+      let csvContent = "\uFEFFРеті,Қонақтың Аты-Жөні,Жауабы,Тіркелген Уақыты\n";
+      guests.forEach((g, idx) => {
+        csvContent += `"${idx+1}","${(g.name||'').replace(/"/g,'""')}","${(g.attendance||'').replace(/"/g,'""')}","${(g.timestamp||'').replace(/"/g,'""')}"\n`;
+      });
+      const blob = new Blob([csvContent], {type:'text/csv;charset=utf-8;'});
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'Kumisai_Azhe_75_Guests.csv';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      showToast("CSV жүктелді");
+    }
+
+    function clearGuestList() {
+      if (confirm("Барлық қонақтар тізімін өшіресіз бе?")) {
+        localStorage.removeItem('kumisai_rsvp_list');
+        renderGuests();
+        showToast("Тізім тазартылды");
+      }
+    }
+
+    function toggleAdminPanel() {
+      const board = document.getElementById('guestAdminBoard');
+      board.classList.toggle('hidden');
+      if (!board.classList.contains('hidden')) board.scrollIntoView({behavior:'smooth'});
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      toast.textContent = msg;
+      toast.classList.remove('hidden');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => toast.classList.add('hidden'), 2800);
+    }
+
+    function showPlaceholderSilhouette(imgElement) {
+      imgElement.classList.add('hidden');
+      const ph = document.getElementById('grandmaPlaceholder');
+      ph.classList.remove('hidden');
+      ph.classList.add('flex');
+    }
+
+    function escapeHTML(str) {
+      return String(str).replace(/[&<>'"]/g, s => ({
+        '&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'
+      }[s]));
+    }
+
+    function initReveal() {
+      const items = document.querySelectorAll('.reveal');
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) entry.target.classList.add('show');
+        });
+      }, {threshold:0.12});
+      items.forEach(el => io.observe(el));
+    }
+
+    // particles
+    const canvas = document.getElementById('goldCanvas');
+    const ctx = canvas.getContext('2d');
+    let leaves = [], sparks = [], animStarted = false;
+
+    function resizeCanvas() {
+      canvas.width = innerWidth;
+      canvas.height = innerHeight;
+    }
+    addEventListener('resize', resizeCanvas);
+    resizeCanvas();
+
+    class GoldLeaf {
+      constructor(){ this.reset(true); }
+      reset(initial=false){
+        this.x = Math.random()*canvas.width;
+        this.y = initial ? Math.random()*canvas.height : -20;
+        this.size = Math.random()*4+3;
+        this.vy = Math.random()*1.1+.5;
+        this.vx = Math.random()*.8-.4;
+        this.rot = Math.random()*Math.PI*2;
+        this.vr = Math.random()*.03-.015;
+        this.opacity = Math.random()*.35+.35;
+        this.color = Math.random()>.5 ? '#D4AF37' : '#FFEAA5';
+      }
+      update(){
+        this.y += this.vy;
+        this.x += this.vx + Math.sin(this.y/35)*.35;
+        this.rot += this.vr;
+        if(this.y > canvas.height + 20) this.reset();
+      }
+      draw(){
+        ctx.save();
+        ctx.translate(this.x, this.y);
+        ctx.rotate(this.rot);
+        ctx.globalAlpha = this.opacity;
+        ctx.fillStyle = this.color;
+        ctx.beginPath();
+        ctx.ellipse(0,0,this.size,this.size/1.8,0,0,Math.PI*2);
+        ctx.fill();
+        ctx.restore();
+      }
+    }
+    class Spark {
+      constructor(x,y,color){
+        this.x=x; this.y=y; this.color=color;
+        this.size=Math.random()*2.5+1;
+        const a=Math.random()*Math.PI*2, s=Math.random()*6+2;
+        this.vx=Math.cos(a)*s; this.vy=Math.sin(a)*s;
+        this.g=.08; this.opacity=1; this.fade=Math.random()*.02+.015;
+      }
+      update(){ this.vy += this.g; this.x += this.vx; this.y += this.vy; this.opacity -= this.fade; }
+      draw(){ ctx.save(); ctx.globalAlpha=Math.max(0,this.opacity); ctx.fillStyle=this.color; ctx.beginPath(); ctx.arc(this.x,this.y,this.size,0,Math.PI*2); ctx.fill(); ctx.restore(); }
+    }
+
+    function initParticles() {
+      if (animStarted) return;
+      animStarted = true;
+      leaves = Array.from({length:40}, () => new GoldLeaf());
+      animate();
+    }
+    function triggerFireworkBurst() {
+      const colors = ['#FFEAA5','#D4AF37','#8C6B1B','#FFFFFF','#FFD700'];
+      const x = canvas.width/2, y = canvas.height*.68;
+      for (let i=0;i<80;i++) sparks.push(new Spark(x,y,colors[Math.floor(Math.random()*colors.length)]));
+    }
+    function animate(){
+      ctx.clearRect(0,0,canvas.width,canvas.height);
+      leaves.forEach(l => {l.update(); l.draw();});
+      for(let i=sparks.length-1;i>=0;i--){
+        sparks[i].update();
+        if(sparks[i].opacity <= 0) sparks.splice(i,1);
+        else sparks[i].draw();
+      }
+      requestAnimationFrame(animate);
+    }
+  </script>
+</body>
+</html>
